@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+
+motor
+pymongo
+
+pydantic
+pydantic-settings
+
+python-jose[cryptography]
+
+httpx
+
+python-dotenv
